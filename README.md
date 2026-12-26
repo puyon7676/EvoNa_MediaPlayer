@@ -79,15 +79,15 @@ package.json の編集例：<br>
 ※ "main": "main.js" と "scripts": { "start": "electron ." } の2箇所を追加・修正します。<br>
 <br>
 {<br>
-&bsp&&bsp&"name": "evonaplayer",<br>
-&bsp&&bsp&"version": "1.0.0",<br>
-&bsp&&bsp&"main": "main.js",<br>
-&bsp&&bsp&"scripts": {<br>
-&bsp&&bsp&&bsp&&bsp&"start": "electron ."<br>
-&bsp&&bsp&},<br>
-&bsp&&bsp&"devDependencies": {<br>
-&bsp&&bsp&"electron": "^x.x.x" <br>
-&bsp&&bsp&}<br>
+　"name": "evonaplayer",<br>
+　"version": "1.0.0",<br>
+　"main": "main.js",<br>
+　"scripts": {<br>
+　　"start": "electron ."<br>
+　},<br>
+　"devDependencies": {<br>
+　　"electron": "^x.x.x" <br>
+　}<br>
 }<br>
 <br>
 <br>
