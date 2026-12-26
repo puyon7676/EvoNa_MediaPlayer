@@ -12,6 +12,12 @@
 ・利用可能な場合、ゲームパッドを使用しての操作<br>
 <br>
 <br>
+アプリのスクリーンショットを以下のURL（note.com）に掲載しています。<br>
+よかったら、のぞいてみてください。<br>
+https://note.com/puyon_7676/n/ncb094d0ffa6b<br>
+https://note.com/puyon_7676/n/nbaf8c4ff75c0<br>
+<br>
+<br>
 「EvoNa プレイヤー」（以降、本アプリと記します）は、Windows/Macで動作するアプリケーションです。<br>
 Windows8.1/10/11、MacbookNeo(A18版)で動作確認しています。<br>
 <br>
