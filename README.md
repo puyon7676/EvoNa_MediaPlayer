@@ -19,7 +19,7 @@ https://note.com/puyon_7676/n/nbaf8c4ff75c0<br>
 <br>
 <br>
 「EvoNa プレイヤー」（以降、本アプリと記します）は、Windows/Macで動作するアプリケーションです。<br>
-Windows8.1/10/11、MacbookNeo(A18版)で動作確認しています。<br>
+Windows8.1/10/11、MacbookNeoで動作確認しています。<br>
 <br>
 本アプリは「Node.js」および「Electron」と呼ばれる技術を利用して作成しています。<br>
 本アプリを利用するにあたり、「Node.js」および「Electron」を、利用するOSにあわせてインストールする必要があります。<br>
@@ -79,15 +79,15 @@ package.json の編集例：<br>
 ※ "main": "main.js" と "scripts": { "start": "electron ." } の2箇所を追加・修正します。<br>
 <br>
 {<br>
-  "name": "evonaplayer",<br>
-  "version": "1.0.0",<br>
-  "main": "main.js",<br>
-  "scripts": {<br>
-    "start": "electron ."<br>
-  },<br>
-  "devDependencies": {<br>
-    "electron": "^x.x.x" <br>
-  }<br>
+&bsp&&bsp&"name": "evonaplayer",<br>
+&bsp&&bsp&"version": "1.0.0",<br>
+&bsp&&bsp&"main": "main.js",<br>
+&bsp&&bsp&"scripts": {<br>
+&bsp&&bsp&&bsp&&bsp&"start": "electron ."<br>
+&bsp&&bsp&},<br>
+&bsp&&bsp&"devDependencies": {<br>
+&bsp&&bsp&"electron": "^x.x.x" <br>
+&bsp&&bsp&}<br>
 }<br>
 <br>
 <br>
@@ -120,8 +120,8 @@ package.json の編集例：<br>
 ①「コマンドプロンプト」を開きます。<br>
 ②インストール先フォルダに移動します。<br>
 ③以下のコマンドを実行します。<br>
-　　call npm.cmd start -- --action=videoPlay<br>
-　　call npm.cmd start -- --action=YtPlay<br>
+　　【mp4/mp3の場合】call npm.cmd start -- --action=videoPlay<br>
+　　【YouTubeの場合】call npm.cmd start -- --action=YtPlay<br>
 <br>
 ※ 初回起動時のみ、必要なファイルをダウンロードします。<br>
 <br>
@@ -130,8 +130,8 @@ package.json の編集例：<br>
 ①「ターミナル」を開きます。<br>
 ②インストール先フォルダに移動します。<br>
 ③以下のコマンドを実行します。<br>
-　　npm start -- --action=videoPlay<br>
-　　npm start -- --action=YtPlay<br>
+　　【mp4/mp3の場合】npm start -- --action=videoPlay<br>
+　　【YouTubeの場合】npm start -- --action=YtPlay<br>
 <br>
 ※ 初回起動時のみ、必要なファイルをダウンロードします。<br>
 <br>
